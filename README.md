@@ -1,2 +1,2 @@
-# crash-course
-we learn git,github,pipeline
+# Pipelines
+git,github,pipeline
